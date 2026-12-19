@@ -26,3 +26,7 @@ Start the server GUI first, then one or more client GUIs (from the project root)
 python -m gui.server_gui
 python -m gui.client_gui
 ```
+
+## Demo
+
+A short video demo of the project: [demo/demo.mp4](demo/demo.mp4)
